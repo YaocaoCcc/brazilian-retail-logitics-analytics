@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw and generated data are downloaded locally.
+data/raw/
+data/processed/
+
+# The supplied thin PBIX and PDF contain private Power BI Service linkage.
+private-source/
+*.pbix
+
+# Local Power BI and editor artifacts.
+*.pbit
+*.pbix.tmp
+.vscode/
+.idea/
